@@ -1,0 +1,69 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1908 >>
+stream
+0.059 0.090 0.165 rg
+0 712 612 80 re f
+0.486 0.227 0.929 rg
+0 706 612 6 re f
+1 1 1 rg
+BT /F2 10 Tf 48 762 Td (ONE_-DAY-_BATTERS  |  COMMUNITY STUDY MATERIAL) Tj ET
+BT /F2 17 Tf 48 738 Td (Decision Trees, Random Forests & Boosting Exam Guide) Tj ET
+0.82 0.86 0.95 rg
+BT /F1 10 Tf 48 720 Td (Machine Learning \(AI301\)  |  Unit 4  |  Study Guides) Tj ET
+0.945 0.955 0.980 rg
+44 630 524 62 re f
+0.39 0.40 0.95 RG 0.8 w 44 630 524 62 re S
+0.118 0.161 0.231 rg
+BT /F1 9.5 Tf 56 672 Td (Contributor: Rohan Reddy \(3rd Year, AI & ML\)) Tj ET
+BT /F1 9.5 Tf 56 657 Td (Institution: JNTU Hyderabad  |  Semester: Semester 5  |  Year: 2026) Tj ET
+BT /F1 9.5 Tf 56 642 Td (Summary: Clear visual breakdown of Gini impurity, entropy, information gain, bagging vs boostin) Tj ET
+0.118 0.227 0.541 rg
+BT /F2 12.5 Tf 48 602 Td (1. Splitting Criteria) Tj ET
+0.486 0.227 0.929 RG 1 w 48 596 m 260 596 l S
+0.15 0.18 0.25 rg
+BT /F1 10 Tf 56 580 Td (- Entropy H\(S\) = -sum\(p_i * log2\(p_i\)\); measures node impurity.) Tj ET
+BT /F1 10 Tf 56 565 Td (- Gini Impurity G = 1 - sum\(p_i^2\); faster than entropy because no log computation.) Tj ET
+BT /F1 10 Tf 56 550 Td (- Information Gain chooses the feature producing the greatest purity improvement.) Tj ET
+0.118 0.227 0.541 rg
+BT /F2 12.5 Tf 48 527 Td (2. Bagging vs Boosting) Tj ET
+0.486 0.227 0.929 RG 1 w 48 521 m 260 521 l S
+0.15 0.18 0.25 rg
+BT /F1 10 Tf 56 505 Td (- Random Forest trains independent trees on bootstrapped samples to reduce variance.) Tj ET
+BT /F1 10 Tf 56 490 Td (- AdaBoost and Gradient Boosting train sequential learners focused on residual errors.) Tj ET
+BT /F1 10 Tf 56 475 Td (- Prevent overfitting using max_depth, min_samples_leaf, and cost-complexity pruning.) Tj ET
+0.85 0.87 0.92 RG 0.5 w 48 52 m 564 52 l S
+0.40 0.45 0.55 rg
+BT /F1 8.5 Tf 48 36 Td (One Student Shares. Thousands of Students Learn.  |  One_-day-_Batters Educational Library) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2362
+%%EOF
