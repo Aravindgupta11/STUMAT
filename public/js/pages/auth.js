@@ -1,19 +1,10 @@
 window.Pages = window.Pages || {};
 
-const GOOGLE_SVG = `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>`;
-
-Pages.login = function (main, params) {
+Pages.login = function (main) {
   if (APP.user) {
     window.location.hash = '#/dashboard';
     return;
   }
-  const oauthErr = params && params.get ? params.get('oauth_error') : '';
-  const cbUrl = `${window.location.origin}/auth/callback`;
-  const initialAlert = oauthErr === 'google_not_enabled'
-    ? `<div class="alert alert-warning">${icon('alert', 16)}<div><strong>Google Sign-In is ready to activate:</strong> Enable Google under <em>Supabase Dashboard → Authentication → Providers → Google</em>, add your Google OAuth Client ID &amp; Secret, and add <code>${UI.esc(cbUrl)}</code> as an allowed Redirect URL.</div></div>`
-    : oauthErr
-      ? `<div class="alert alert-danger">${icon('alert', 16)}<span>${UI.esc(oauthErr)}</span></div>`
-      : '';
 
   main.innerHTML = `
     <div class="auth-wrap">
@@ -23,13 +14,7 @@ Pages.login = function (main, params) {
           <h1>Welcome Back</h1>
           <p>Sign in to upload, download, and bookmark study materials.</p>
         </div>
-        <div id="login-alert">${initialAlert}</div>
-        <a href="/api/auth/google" class="btn btn-outline btn-block btn-lg" style="margin-bottom:16px;background:var(--surface-elevated);">${GOOGLE_SVG}<span>Continue with Google</span></a>
-        <div class="flex items-center gap-3 mb-4 text-xs text-muted">
-          <span style="flex:1;height:1px;background:var(--border);"></span>
-          <span>OR SIGN IN WITH EMAIL</span>
-          <span style="flex:1;height:1px;background:var(--border);"></span>
-        </div>
+        <div id="login-alert"></div>
         <form id="login-form" class="stack" style="gap:14px;">
           <div class="form-group">
             <label class="form-label" for="login-email">Email Address</label>
@@ -117,12 +102,6 @@ Pages.register = async function (main) {
           <p>Join students from colleges everywhere sharing verified study materials.</p>
         </div>
         <div id="reg-alert"></div>
-        <a href="/api/auth/google" class="btn btn-outline btn-block btn-lg" style="margin-bottom:16px;background:var(--surface-elevated);">${GOOGLE_SVG}<span>Sign up with Google</span></a>
-        <div class="flex items-center gap-3 mb-4 text-xs text-muted">
-          <span style="flex:1;height:1px;background:var(--border);"></span>
-          <span>OR REGISTER WITH EMAIL</span>
-          <span style="flex:1;height:1px;background:var(--border);"></span>
-        </div>
         <form id="reg-form" class="form-grid">
           <div class="form-group full">
             <label class="form-label" for="reg-name">Full Name <span class="req">*</span></label>
