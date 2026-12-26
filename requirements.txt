@@ -1,0 +1,4 @@
+# One_-day-_Batters Python Backend Dependencies
+# Note: tornado and argon2-cffi are already installed in this environment.
+tornado>=6.4
+argon2-cffi>=23.1
