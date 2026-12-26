@@ -1,4 +1,4 @@
-# One_-day-_Batters Python Backend Dependencies
-# Note: tornado and argon2-cffi are already installed in this environment.
+# STUMAT Python Backend Dependencies
 tornado>=6.4
+httpx>=0.27
 argon2-cffi>=23.1

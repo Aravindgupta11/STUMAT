@@ -47,7 +47,7 @@ def load_dotenv_file():
 load_dotenv_file()
 
 PORT = int(os.environ.get("PORT", "8000"))
-HOST = os.environ.get("HOST", "127.0.0.1")
+HOST = "0.0.0.0" if os.environ.get("RENDER") else os.environ.get("HOST", "127.0.0.1")
 APP_BASE_URL = os.environ.get("APP_BASE_URL", f"http://{HOST}:{PORT}").rstrip("/")
 MAX_UPLOAD_MB = int(os.environ.get("MAX_UPLOAD_MB", "25"))
 MAX_UPLOAD_BYTES = MAX_UPLOAD_MB * 1024 * 1024
