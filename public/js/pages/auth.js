@@ -8,8 +8,9 @@ Pages.login = function (main, params) {
     return;
   }
   const oauthErr = params && params.get ? params.get('oauth_error') : '';
+  const cbUrl = `${window.location.origin}/auth/callback`;
   const initialAlert = oauthErr === 'google_not_enabled'
-    ? `<div class="alert alert-warning">${icon('alert', 16)}<div><strong>Google Sign-In is ready to activate:</strong> Enable Google under <em>Supabase Dashboard → Authentication → Providers → Google</em>, add your Google OAuth Client ID &amp; Secret, and add <code>http://127.0.0.1:8000/auth/callback</code> as an allowed Redirect URL.</div></div>`
+    ? `<div class="alert alert-warning">${icon('alert', 16)}<div><strong>Google Sign-In is ready to activate:</strong> Enable Google under <em>Supabase Dashboard → Authentication → Providers → Google</em>, add your Google OAuth Client ID &amp; Secret, and add <code>${UI.esc(cbUrl)}</code> as an allowed Redirect URL.</div></div>`
     : oauthErr
       ? `<div class="alert alert-danger">${icon('alert', 16)}<span>${UI.esc(oauthErr)}</span></div>`
       : '';
